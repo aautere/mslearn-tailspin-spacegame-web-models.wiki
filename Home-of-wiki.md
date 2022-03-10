@@ -8,3 +8,5 @@ Welcome to the mslearn-tailspin-spacegame-web-models wiki!
 Here is an image.
 
 `code is here i = ++`
+
+Here is link to a page [page]()
