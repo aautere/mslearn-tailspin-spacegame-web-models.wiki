@@ -9,4 +9,4 @@ Here is an image.
 
 `code is here i = ++`
 
-Here is link to a page [page]()
+Here is link to a page [page](page)
